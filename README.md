@@ -2,6 +2,8 @@
 
 An open-data analysis and interactive web platform that scores countries as defense-export targets from economic, governance, and conflict indicators (World Bank, WGI, UCDP, SIPRI; 1991-2020) — and statistically tests what actually predicts arms imports.
 
+**Team and my role.** A seven-person team project from the Hanwha Aerospace Smart Data Analysis Course (2024), awarded 1st of all teams. I drove it end to end: data collection, preprocessing, the analysis, and the web build and design.
+
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
 [![Pandas](https://img.shields.io/badge/Pandas-ETL-150458.svg)](https://pandas.pydata.org/)
 [![Scikit-learn](https://img.shields.io/badge/Scikit--learn-KMeans-F7931E.svg)](https://scikit-learn.org/)
